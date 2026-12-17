@@ -1,0 +1,300 @@
+
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pentru iubirea mea ❤️</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Georgia, serif;
+  background: linear-gradient(145deg, #fff0f2, #f9e4e6, #fff8f0);
+  color: #754b53;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 22px;
+  overflow-x: hidden;
+}
+
+.container {
+  width: 100%;
+  max-width: 480px;
+  text-align: center;
+}
+
+.small {
+  letter-spacing: 3px;
+  font-size: 11px;
+  color: #b47c86;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-weight: normal;
+  font-size: 30px;
+  color: #a65e70;
+  line-height: 1.3;
+}
+
+.subtitle {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #99727a;
+}
+
+.envelope {
+  margin: 40px auto 20px;
+  width: 230px;
+  height: 155px;
+  position: relative;
+  cursor: pointer;
+  background: #d99aa7;
+  border-radius: 5px;
+  box-shadow: 0 15px 35px #a65e7030;
+  transition: transform .3s;
+}
+
+.envelope:hover { transform: translateY(-5px); }
+
+.envelope:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-left: 115px solid transparent;
+  border-right: 115px solid transparent;
+  border-top: 90px solid #edbdc5;
+  transform-origin: top;
+  transition: transform .7s;
+  z-index: 3;
+}
+
+.envelope.open:before {
+  transform: rotateX(180deg);
+  z-index: 0;
+}
+
+.envelope:after {
+  content: "♥";
+  position: absolute;
+  top: 55px;
+  left: 100px;
+  font-size: 30px;
+  color: white;
+  z-index: 4;
+}
+
+.envelope.open:after { display: none; }
+
+.tap {
+  font-size: 13px;
+  color: #a66b77;
+  margin-bottom: 30px;
+}
+
+.letter {
+  display: none;
+  background: #fffdf9;
+  border: 1px solid #f0dce0;
+  padding: 27px 22px;
+  border-radius: 8px;
+  box-shadow: 0 12px 40px #9c667018;
+  text-align: left;
+  line-height: 1.85;
+  font-size: 15px;
+  animation: appear .9s ease;
+}
+
+.letter h2 {
+  text-align: center;
+  color: #b36679;
+  font-weight: normal;
+  font-size: 25px;
+}
+
+.letter p { margin: 16px 0; }
+
+.signature {
+  text-align: center;
+  color: #b36679;
+  font-size: 21px;
+  font-style: italic;
+  margin-top: 25px;
+}
+
+button {
+  border: none;
+  border-radius: 30px;
+  padding: 13px 24px;
+  margin-top: 20px;
+  background: #c77e8d;
+  color: white;
+  font-family: inherit;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+#final {
+  display: none;
+  text-align: center;
+  padding: 30px 5px;
+  animation: appear 1s ease;
+}
+
+#final h2 {
+  color: #ad6375;
+  font-weight: normal;
+  font-size: 28px;
+}
+
+.heart {
+  position: fixed;
+  bottom: -30px;
+  color: #d78c9b;
+  animation: float 7s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes float {
+  to { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+  <div class="small">O scrisoare din inimă</div>
+
+  <h1>Pentru tine,<br>iubirea mea ❤️</h1>
+
+  <p class="subtitle">
+    Chiar dacă acum suntem la distanță,<br>
+    am câteva cuvinte pe care vreau să ți le spun.
+  </p>
+
+  <div class="envelope" id="envelope"
+       onclick="openLetter()"></div>
+
+  <div class="tap" id="tap">
+    Apasă pe plic pentru a-l deschide ♥
+  </div>
+
+  <div class="letter" id="letter">
+
+    <h2>Draga mea... ❤️</h2>
+
+    <p>
+      Vreau să-ți spun ceva din suflet.
+      Îmi pare sincer rău pentru felul în care
+      am reacționat, pentru că am ridicat tonul
+      și ți-am răspuns atât de dur.
+    </p>
+
+    <p>
+      Chiar dacă și eu am avut emoții și lucruri
+      pe suflet, nu trebuia să ajungem să ne
+      rănim prin cuvinte. Îmi asum partea mea
+      și îmi doresc să fiu mai atent la felul
+      în care vorbesc cu tine.
+    </p>
+
+    <p>
+      Nu vreau să porți tristețea aceasta cu tine.
+      Astăzi este o zi specială pentru sora ta
+      și vreau să te bucuri de ea din toată inima.
+      Să râzi, să zâmbești, să faci poze,
+      să te distrezi și să aduni amintiri frumoase.
+    </p>
+
+    <p>
+      Te rog să nu lași cearta noastră să-ți
+      umbrească ziua. Nu trebuie să rezolvăm
+      totul chiar acum. Putem vorbi liniștiți
+      când ne vom regăsi.
+    </p>
+
+    <p>
+      Distanța dintre noi este doar în kilometri,
+      nu și în ceea ce simt pentru tine.
+      Abia aștept să te îmbrățișez și să-ți spun
+      toate acestea privind în ochii tăi.
+    </p>
+
+    <p>
+      Bucură-te de ziua aceasta, iubirea mea.
+      Meriți liniște, fericire și multe zâmbete.
+    </p>
+
+    <div class="signature">
+      Te iubesc! ❤️
+    </div>
+
+    <button onclick="showFinal()">
+      Mai am ceva să-ți spun...
+    </button>
+
+  </div>
+
+  <div id="final">
+    <h2>Un ultim gând... 🥹</h2>
+    <p>
+      Dacă aș putea fi acum lângă tine,
+      te-aș lua în brațe și ți-aș spune
+      că ești foarte importantă pentru mine.
+    </p>
+    <h1>Te aleg pe tine. Mereu. ❤️</h1>
+    <p class="signature">Cu drag, al tău. ♥</p>
+  </div>
+
+</div>
+
+<script>
+function openLetter() {
+  document.getElementById("envelope").classList.add("open");
+  document.getElementById("tap").style.display = "none";
+
+  setTimeout(() => {
+    document.getElementById("letter").style.display = "block";
+    document.getElementById("letter").scrollIntoView({
+      behavior: "smooth",
+      block: "start"
+    });
+  }, 450);
+}
+
+function showFinal() {
+  document.getElementById("final").style.display = "block";
+  document.getElementById("final").scrollIntoView({
+    behavior: "smooth",
+    block: "center"
+  });
+}
+
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = "♥";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (12 + Math.random() * 18) + "px";
+  heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 10000);
+}
+
+setInterval(createHeart, 1000);
+</script>
+
+</body>
+</html>
